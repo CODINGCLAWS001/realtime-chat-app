@@ -1,21 +1,25 @@
-# Real-Time Chat App
+# Relay chat demo
 
-A modern messaging application built with React and TypeScript.
+Relay is a responsive messaging app demo built with React, TypeScript, and Vite. It includes seeded direct and group conversations, searchable chats and messages, unread filters, file attachments, a conversation details panel, and a composer that supports Enter to send and Shift+Enter for a new line.
 
-## Planned Features
+## Live demo
 
-- Authentication
-- One-to-one chat
-- Group chat
-- Online status
-- Socket.IO integration
+https://codingclaws001.github.io/realtime-chat-app/
 
-## Tech Stack
+## Run locally
 
-- React
-- TypeScript
-- Vite
+```bash
+npm install
+npm run dev
+```
 
-## Status
+The demo keeps messages and new conversations in this browser's local storage. It does not include account authentication or a shared server, so messages are not delivered to other users or devices.
 
-🚧 Under development.
+## Build
+
+```bash
+npm run build
+npm run preview
+```
+
+GitHub Actions builds the Vite app and deploys the `dist` folder to GitHub Pages when changes reach `main`.
